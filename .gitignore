@@ -1,0 +1,15 @@
+# Environment files & local credentials
+.env
+.env.*
+!.env.example
+supabase-config.js
+
+# Build & deployment artifacts
+dist/
+.vercel/
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

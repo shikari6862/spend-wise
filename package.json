@@ -1,0 +1,9 @@
+{
+  "name": "spendwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpendWise — Personal Expense Tracker (HTML, CSS, Vanilla JS + Supabase)",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
